@@ -166,8 +166,13 @@ pogoduck window [SIZE]    start it in a window, 900x540 if you don't say how lar
 pogoduck install [FILE]   set everything up from Pogoduck.apk
 pogoduck menu             add the game to the app menu (not needed on NixOS)
 pogoduck prepare          get the next start ready, for the quick start
+pogoduck put-saves        bring back the progress from the folder saves, see below
 pogoduck status           show what is installed where
 ```
+
+After each game, a copy of your progress goes into the folder `saves` in there, a few small files.
+To bring back an old one, replace that folder with it and run `pogoduck put-saves`. (On NixOS, [Game
+Saves](https://github.com/KaleniG/ludusavi-gnome) can do that for you.)
 
 Your progress is in the file `android.img` in `~/.local/share/pogoduck`; to keep it somewhere else,
 set `POGODUCK_DIR` to that folder, or `gameFolder` on [NixOS](#nixos). To remove everything, delete
